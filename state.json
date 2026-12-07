@@ -1,18 +1,18 @@
 {
   "Secret Lair – Drop Series (offizieller Store)": {
     "hash": "e7a3b8587f8b9a51c23686d8f8fea2d27b0416dcea5ec2c935566ce2fbbbc2c9",
-    "checked_at": 1796635365
+    "checked_at": 1796684731
   },
   "Secret Lair – Chaos Vault (offizieller Store)": {
     "hash": "8db9977a10dee49c906aa17d0c733bcbc7caf6890cffa354c78c38195f7cd24a",
-    "checked_at": 1796635365
+    "checked_at": 1796684731
   },
   "MTG Wizards News – Ankündigungen": {
     "hash": "c0baddb01ff72abb11e90085100607247a73e9673aef430cd19994bcf09b67ab",
-    "checked_at": 1796635365
+    "checked_at": 1796684731
   },
   "ICv2 – Branchen-News (RSS, oft vor der offiziellen Ankündigung)": {
-    "hash": "8f7a1118d01eeec7e72da78c768f1beb7633f0b6ac7a6611f7d2083a6f0468fa",
-    "checked_at": 1796635365
+    "hash": "3f16a0283a9c96dbc425d38c0c50f4e860c0caa8e5cfdd566ede3102a78a73f7",
+    "checked_at": 1796684731
   }
 }
